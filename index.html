@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raghupthi | Web Developer Portfolio</title>
+    <meta name="description" content="Raghupthi — IT Student & Web Developer. Explore my projects, skills, and get in touch.">
+    <meta name="keywords" content="Raghupthi, portfolio, web developer, IT student, frontend, backend">
+    <meta name="author" content="Raghupthi">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Cursor Glow -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Particle Canvas -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+                <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+                <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+                <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+                <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-text">
+                <p class="hero-greeting">
+                    <a href="admin.html" style="cursor: default; text-decoration: none;"><span class="wave">👋</span></a> Hey there, I'm
+                </p>
+                <h1 class="hero-name">
+                    <span id="heroNameText">Raghupthi</span><span class="accent cursor-blink">_</span>
+                </h1>
+                <div class="hero-role-wrapper">
+                    <span class="hero-role-prefix">I'm a</span>
+                    <span class="hero-role" id="typedRole"></span>
+                </div>
+                <p class="hero-description" id="heroBioText">
+                    Passionate IT student crafting modern, responsive web experiences. 
+                    I turn ideas into clean code and beautiful interfaces.
+                </p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary" id="heroProjectsBtn">
+                        <span>View My Work</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-outline" id="heroContactBtn">
+                        <span>Let's Talk</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </a>
+                </div>
+                <div class="hero-social">
+                    <a href="https://github.com/" target="_blank" class="social-link" id="socialGithub" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://linkedin.com/" target="_blank" class="social-link" id="socialLinkedin" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="mailto:raghupthi@email.com" class="social-link" id="socialEmail" aria-label="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="https://instagram.com/" target="_blank" class="social-link" id="socialInstagram" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="avatar-container">
+                    <img src="imd.jpg" alt="Raghupthi - Web Developer" class="avatar-image" id="heroAvatar">
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator" id="scrollIndicator">
+            <span>Scroll Down</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">&lt;about&gt;</span>
+                <h2 class="section-title">About <span class="accent">Me</span></h2>
+                <p class="section-subtitle">Get to know who I am</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <div class="glass-card about-card">
+                        <h3>Who am I?</h3>
+                        <div id="aboutDescriptionText">
+                            <p>
+                                I'm <strong id="aboutNameText">Raghupthi</strong>, an IT student with a deep passion for web development. 
+                                I love building modern, responsive websites and web applications that not only look great 
+                                but also deliver seamless user experiences.
+                            </p>
+                            <p>
+                                My journey in tech started with curiosity — taking apart how websites work — and evolved 
+                                into a full-blown obsession with clean code, pixel-perfect design, and cutting-edge technologies. 
+                                I believe every line of code tells a story.
+                            </p>
+                        </div>
+
+                        <a href="assets/resume.pdf" download class="btn btn-primary resume-btn" id="downloadResumeBtn">
+                            <i class="fas fa-download"></i>
+                            <span>Download Resume</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="about-info">
+                    <div class="glass-card info-card">
+                        <div class="info-item">
+                            <div class="info-icon"><i class="fas fa-user"></i></div>
+                            <div>
+                                <span class="info-label">Name</span>
+                                <span class="info-value">Raghupthi</span>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon"><i class="fas fa-graduation-cap"></i></div>
+                            <div>
+                                <span class="info-label">Education</span>
+                                <span class="info-value">IT Student</span>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon"><i class="fas fa-code"></i></div>
+                            <div>
+                                <span class="info-label">Specialization</span>
+                                <span class="info-value">Web Development</span>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div>
+                                <span class="info-label">Location</span>
+                                <span class="info-value" id="aboutLocationText">India</span>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon"><i class="fas fa-circle-check"></i></div>
+                            <div>
+                                <span class="info-label">Status</span>
+                                <span class="info-value available">Open for Opportunities</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">&lt;skills&gt;</span>
+                <h2 class="section-title">My <span class="accent">Skills</span></h2>
+                <p class="section-subtitle">Technologies & tools I work with</p>
+            </div>
+            <div class="skills-category-list">
+                
+                <!-- Frontend -->
+                <div class="skill-category-block">
+                    <h3 class="category-title"><i class="fas fa-desktop"></i> Frontend</h3>
+                    <div class="skills-grid">
+                        <div class="skill-card glass-card" style="--skill-color: #E44D26;">
+                            <div class="skill-header">
+                                <div class="skill-icon"><i class="fab fa-html5"></i></div>
+                                <div class="skill-info"><h4>HTML</h4></div>
+                            </div>
+                        </div>
+                        <div class="skill-card glass-card" style="--skill-color: #2965F1;">
+                            <div class="skill-header">
+                                <div class="skill-icon"><i class="fab fa-css3-alt"></i></div>
+                                <div class="skill-info"><h4>CSS</h4></div>
+                            </div>
+                        </div>
+                        <div class="skill-card glass-card" style="--skill-color: #F7DF1E;">
+                            <div class="skill-header">
+                                <div class="skill-icon"><i class="fab fa-js"></i></div>
+                                <div class="skill-info"><h4>JavaScript</h4></div>
+                            </div>
+                        </div>
+                        <div class="skill-card glass-card" style="--skill-color: #61DAFB;">
+                            <div class="skill-header">
+                                <div class="skill-icon"><i class="fab fa-react"></i></div>
+                                <div class="skill-info"><h4>React</h4></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Backend -->
+                <div class="skill-category-block">
+                    <h3 class="category-title"><i class="fas fa-server"></i> Backend</h3>
+                    <div class="skills-grid">
+                        <div class="skill-card glass-card" style="--skill-color: #68A063;">
+                            <div class="skill-header">
+                                <div class="skill-icon"><i class="fab fa-node-js"></i></div>
+                                <div class="skill-info"><h4>Node.js</h4></div>
+                            </div>
+                        </div>
+                        <div class="skill-card glass-card" style="--skill-color: #EEEEEE;">
+                            <div class="skill-header">
+                                <div class="skill-icon"><i class="fas fa-code"></i></div>
+                                <div class="skill-info"><h4>Express</h4></div>
+                            </div>
+                        </div>
+                        <div class="skill-card glass-card" style="--skill-color: #3776AB;">
+                            <div class="skill-header">
+                                <div class="skill-icon"><i class="fab fa-python"></i></div>
+                                <div class="skill-info"><h4>Python</h4></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Database -->
+                <div class="skill-category-block">
+                    <h3 class="category-title"><i class="fas fa-database"></i> Database</h3>
+                    <div class="skills-grid">
+                        <div class="skill-card glass-card" style="--skill-color: #00758F;">
+                            <div class="skill-header">
+                                <div class="skill-icon"><i class="fas fa-database"></i></div>
+                                <div class="skill-info"><h4>MySQL</h4></div>
+                            </div>
+                        </div>
+                        <div class="skill-card glass-card" style="--skill-color: #47A248;">
+                            <div class="skill-header">
+                                <div class="skill-icon"><i class="fas fa-leaf"></i></div>
+                                <div class="skill-info"><h4>MongoDB</h4></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tools -->
+                <div class="skill-category-block">
+                    <h3 class="category-title"><i class="fas fa-tools"></i> Tools</h3>
+                    <div class="skills-grid">
+                        <div class="skill-card glass-card" style="--skill-color: #007ACC;">
+                            <div class="skill-header">
+                                <div class="skill-icon"><i class="fas fa-code"></i></div>
+                                <div class="skill-info"><h4>VS Code</h4></div>
+                            </div>
+                        </div>
+                        <div class="skill-card glass-card" style="--skill-color: #F05032;">
+                            <div class="skill-header">
+                                <div class="skill-icon"><i class="fab fa-git-alt"></i></div>
+                                <div class="skill-info"><h4>Git</h4></div>
+                            </div>
+                        </div>
+                        <div class="skill-card glass-card" style="--skill-color: #FFFFFF;">
+                            <div class="skill-header">
+                                <div class="skill-icon"><i class="fab fa-github"></i></div>
+                                <div class="skill-info"><h4>GitHub</h4></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section projects" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">&lt;projects&gt;</span>
+                <h2 class="section-title">Featured <span class="accent">Projects</span></h2>
+                <p class="section-subtitle">A selection of my recent work</p>
+            </div>
+            <div class="projects-grid" id="projectsGrid">
+                <!-- Project 1 -->
+                <div class="project-card glass-card" id="project1">
+                    <div class="project-image">
+                        <img src="CertVault.png" alt="CertVault - Certificate Portal">
+                        <div class="project-overlay">
+                            <a href="https://app-4b2f1bd4-f47d-498f-a11c-aba20fa0d216.cleverapps.io/" target="_blank" class="project-link" aria-label="View CertVault Live"><i class="fas fa-external-link-alt"></i></a>
+                            <a href="https://github.com/Raghu9894/Cervault" target="_blank" class="project-link" aria-label="View CertVault Code"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>CertVault</h3>
+                        <p>A secure E-Certificate Portal allowing admins to generate certificates and students to instantly verify and download them using a SQLite backend.</p>
+                        <div class="project-tags">
+                            <span>Node.js</span>
+                            <span>Express</span>
+                            <span>SQLite</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">&lt;contact&gt;</span>
+                <h2 class="section-title">Get In <span class="accent">Touch</span></h2>
+                <p class="section-subtitle">Have a project in mind? Let's work together!</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info-panel">
+                    <div class="glass-card contact-details">
+                        <h3>Let's Connect</h3>
+                        <p>I'm always excited to discuss new projects, creative ideas, or opportunities to bring your vision to life.</p>
+                        <div class="contact-methods">
+                            <div class="contact-method">
+                                <div class="method-icon"><i class="fas fa-envelope"></i></div>
+                                <div>
+                                    <span class="method-label">Email</span>
+                                    <a href="mailto:raghupthi@email.com" class="method-value">raghupthi@email.com</a>
+                                </div>
+                            </div>
+                            <div class="contact-method">
+                                <div class="method-icon"><i class="fas fa-map-marker-alt"></i></div>
+                                <div>
+                                    <span class="method-label">Location</span>
+                                    <span class="method-value" id="contactLocationText">India</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="contact-socials">
+                            <a href="https://github.com/" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                            <a href="https://linkedin.com/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="mailto:raghupthi@email.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                            <a href="https://instagram.com/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-panel">
+                    <form class="glass-card contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="formName" name="name" required placeholder=" ">
+                            <label for="formName">Your Name</label>
+                            <div class="form-line"></div>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="formEmail" name="email" required placeholder=" ">
+                            <label for="formEmail">Your Email</label>
+                            <div class="form-line"></div>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="formSubject" name="subject" placeholder=" ">
+                            <label for="formSubject">Subject</label>
+                            <div class="form-line"></div>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="formMessage" name="message" rows="4" required placeholder=" "></textarea>
+                            <label for="formMessage">Your Message</label>
+                            <div class="form-line"></div>
+                        </div>
+                        <button type="submit" class="btn btn-primary submit-btn" id="formSubmitBtn">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <a href="#" class="footer-logo">
+                    <span class="logo-bracket">&lt;</span>Raghupthi<span class="logo-bracket">/&gt;</span>
+                </a>
+                <p class="footer-text">Designed & Built with <span class="heart">❤</span> by Raghupthi</p>
+                <p class="footer-copyright">&copy; 2026 All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
